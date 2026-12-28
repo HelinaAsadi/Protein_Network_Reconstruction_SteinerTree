@@ -1,2 +1,2 @@
 # Protein_Network_Reconstruction_SteinerTree
-Using target_disease association data, to retrieve 25 initial proteins as terminal nodes, and then Reconstructing the protein network by Steiner Tree to find Steiner nodes from a PPIs dataset.
+Using disease–target association data to select 25 initial proteins as terminal nodes, then reconstructing a protein interaction network using the Steiner tree algorithm to identify intermediate (Steiner) nodes in a PPI network.
