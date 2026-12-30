@@ -6,6 +6,5 @@ Network reconstruction can be very useful when it comes to finding latent or los
 **Note** that this project is a computational learning project in a biological context, and not an attempt to discover clinically meaningful biomarkers. Neither the initial network nor the latter claims to be comprehensive.  
 <br>
 <br>
-**Explaining what each file does:
-retrieving_terminal_nodes jupyter notebook:
+**Explaining what each file does retrieving_terminal_nodes jupyter notebook:**
 25 initial network nodes are retrieved from Open Targets Platform, from its target-disease association dataset for the ovarian cancer (EFO: MONDO_0008170)
