@@ -7,4 +7,4 @@ Network reconstruction can be very useful when it comes to finding latent or los
 <br>
 <br>
 **Explaining what each file does retrieving_terminal_nodes jupyter notebook:**
-25 initial network nodes are retrieved from Open Targets Platform, from its target-disease association dataset for the ovarian cancer (EFO: MONDO_0008170)
+25 initial network nodes are retrieved from [Open Targets Platform](https://platform.opentargets.org/disease/MONDO_0008170/associations?sort=score%3Adesc&weights=1), from its target-disease association dataset for the ovarian cancer (EFO: MONDO_0008170)
